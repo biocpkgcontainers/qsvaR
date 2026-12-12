@@ -1,3 +1,13 @@
+# qsvaR 1.19.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* `qsvaR` now uses `cli` and `rlang` for its error, warning, and other
+messages, following the tidyverse style, as done in `biocthis` for
+<https://github.com/lcolladotor/biocthis/issues/47>. When `sva::num.sv()`
+fails, `k_qsvs()` now gives a single error that includes the likely cause
+and the original error, instead of a warning followed by the original error.
+
 # qsvaR 1.19.1
 
 MINOR IMPROVEMENTS
