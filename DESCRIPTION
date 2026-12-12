@@ -21,8 +21,9 @@ Description: The qsvaR package contains functions for removing the effect of
     degradation. The components can be used in differential expression analysis
     to remove the effects of degradation.
 License: Artistic-2.0
-URL: https://github.com/LieberInstitute/qsvaR
-BugReports: https://support.bioconductor.org/t/qsvaR
+URL: https://github.com/LieberInstitute/qsvaR,
+    https://research.libd.org/qsvaR/
+BugReports: https://support.bioconductor.org/tag/qsvaR
 biocViews: Software, WorkflowStep, Normalization, BiologicalQuestion,
     DifferentialExpression, Sequencing, Coverage
 Encoding: UTF-8
